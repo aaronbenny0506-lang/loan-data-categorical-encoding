@@ -2,7 +2,7 @@
 
 This repository contains a Pandas-only preprocessing pipeline that converts
 the categorical columns in a loan-application dataset (`loan.csv`) into
-numerical form, suitable for machine learning models.
+numerical form suitable for machine learning models.
 
 ## Repository Structure
 
@@ -19,7 +19,7 @@ loan-preprocessing/
 ## Dataset
 
 `loan.csv` contains 45,015 rows and 12 columns describing loan applicants,
-including demographic info, loan details, and the loan outcome
+including demographic info, loan details and the loan outcome
 (`loan_status`).
 
 ## Steps Performed
@@ -44,7 +44,7 @@ including demographic info, loan details, and the loan outcome
    | `person_home_ownership` | Nominal (4 categories) | One-hot encoding (`pd.get_dummies`) | Same reasoning as above. |
 
    All encoding is done with **Pandas only** (`.map()` for binary/ordinal
-   columns, `pd.get_dummies()` for nominal columns) — no scikit-learn or
+   columns, `pd.get_dummies()` for nominal columns), no scikit-learn or
    other libraries are used.
 
 5. **Save the cleaned dataset** to `data/loan_cleaned.csv`. The final
