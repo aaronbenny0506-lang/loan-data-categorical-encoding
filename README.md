@@ -8,12 +8,10 @@ numerical form suitable for machine learning models.
 
 ```
 loan-preprocessing/
-├── data/
-│   ├── loan.csv            # Original raw dataset
-│   └── loan_cleaned.csv    # Cleaned, fully numeric dataset (output)
-├── src/
-│   └── preprocess.py       # Preprocessing script
-└── README.md
+|loan.csv            # Original raw dataset
+|loan_cleaned.csv    # Cleaned, fully numeric dataset (output)
+|preprocess.py       # Preprocessing script
+|README.md
 ```
 
 ## Dataset
