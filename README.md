@@ -12,6 +12,7 @@ loan-preprocessing/
 |loan_cleaned.csv    # Cleaned, fully numeric dataset (output)
 |preprocess.py       # Preprocessing script
 |README.md
+|requirements.txt
 ```
 
 ## Dataset
